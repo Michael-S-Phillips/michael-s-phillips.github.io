@@ -35,7 +35,7 @@
       "planet": "earth",
       "topic": "astrobiology",
       "pub_type": "conference",
-      "citations": 0,
+      "citations": 1,
       "excerpt": "",
       "cluster": 0
     },
@@ -48,7 +48,7 @@
       "planet": "multi",
       "topic": "astrobiology",
       "pub_type": "conference",
-      "citations": 2,
+      "citations": 0,
       "excerpt": "Discussion of the Frontier Development Lab model for advancing astrobiology research through public-private partnerships and machine learning.",
       "cluster": 0
     },
@@ -165,7 +165,7 @@
       "planet": "multi",
       "topic": "ai_ml",
       "pub_type": "conference",
-      "citations": 0,
+      "citations": 3,
       "excerpt": "",
       "cluster": 7
     },
@@ -516,7 +516,7 @@
       "planet": "multi",
       "topic": "astrobiology",
       "pub_type": "journal",
-      "citations": 10,
+      "citations": 11,
       "excerpt": "Identification and characterization of salt constructs in ancient lake basins as priority targets for astrobiology investigations and biosignature preservation.",
       "cluster": 0
     },
@@ -581,7 +581,7 @@
       "planet": "earth",
       "topic": "remote_sensing",
       "pub_type": "journal",
-      "citations": 18,
+      "citations": 19,
       "excerpt": "Multi-scale framework combining orbital remote sensing with ground observations to identify and predict biosignature patterns in Mars analog environments.",
       "cluster": 0
     },
