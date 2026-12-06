@@ -35,7 +35,7 @@
       "planet": "earth",
       "topic": "astrobiology",
       "pub_type": "conference",
-      "citations": 1,
+      "citations": 0,
       "excerpt": "",
       "cluster": 0
     },
@@ -113,7 +113,7 @@
       "planet": "mars",
       "topic": "mineralogy",
       "pub_type": "conference",
-      "citations": 0,
+      "citations": 1,
       "excerpt": "Spectroscopic detection and analysis of plagioclase in ancient crustal rocks of northern Hellas region on Mars.",
       "cluster": 1
     },
@@ -126,7 +126,7 @@
       "planet": "multi",
       "topic": "other",
       "pub_type": "conference",
-      "citations": 0,
+      "citations": 2,
       "excerpt": "",
       "cluster": 3
     },
@@ -165,7 +165,7 @@
       "planet": "multi",
       "topic": "ai_ml",
       "pub_type": "conference",
-      "citations": 3,
+      "citations": 0,
       "excerpt": "",
       "cluster": 7
     },
@@ -204,7 +204,7 @@
       "planet": "mars",
       "topic": "remote_sensing",
       "pub_type": "conference",
-      "citations": 0,
+      "citations": 1,
       "excerpt": "",
       "cluster": 4
     },
@@ -451,7 +451,7 @@
       "planet": "mars",
       "topic": "mineralogy",
       "pub_type": "journal",
-      "citations": 22,
+      "citations": 23,
       "excerpt": "Discovery of extensive feldspathic crust around the northern Hellas basin rim, providing insights into Mars' primary crustal formation and early differentiation.",
       "cluster": 1
     },
@@ -516,7 +516,7 @@
       "planet": "multi",
       "topic": "astrobiology",
       "pub_type": "journal",
-      "citations": 11,
+      "citations": 12,
       "excerpt": "Identification and characterization of salt constructs in ancient lake basins as priority targets for astrobiology investigations and biosignature preservation.",
       "cluster": 0
     },
